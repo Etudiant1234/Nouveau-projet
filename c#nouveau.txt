@@ -7,6 +7,10 @@ namespace ConsoleApp8
 
             Console.Write("Hello world!");
 
+            int a = 10;
+
+            Console.Writeline(a);
+
 
         }
     }
