@@ -11,7 +11,9 @@ namespace ConsoleApp8
 
             Console.writeline(a);
 
-            
+            int b = 9;
+
+            Console.writeline(b);
 
 
         }
