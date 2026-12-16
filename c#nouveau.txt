@@ -7,7 +7,15 @@ namespace ConsoleApp8
 
             Console.Write("Hello world!");
 
-            
+            int a = 10;
+
+            Console.writeline(a);
+
+            in b = 9;
+
+            Console.Writeline(b);
+
+           
 
 
         }
