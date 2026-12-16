@@ -11,11 +11,7 @@ namespace ConsoleApp8
 
             Console.writeline(a);
 
-            in b = 9;
-
-            Console.Writeline(b);
-
-           
+            
 
 
         }
